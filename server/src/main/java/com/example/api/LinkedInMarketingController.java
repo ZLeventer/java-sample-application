@@ -20,11 +20,11 @@ import static com.example.api.Constants.USER_AGENT_LMS_VALUE;
 
 /*
  * Getting Started with LinkedIn's Marketing APIs ,
- * Documentation: https://docs.microsoft.com/en-us/linkedin/marketing/getting-started
+ * Documentation: https://learn.microsoft.com/en-us/linkedin/marketing/getting-started
  * The additional scopes required to use these functions are:
- * 'rw_ads, rw_organization_admin'
+ * 'r_ads, w_ads' (replaces deprecated 'rw_ads, rw_organization_admin')
  * You can invoke these functions independently with valid access token string as a parameter.
- * More Docs: https://docs.microsoft.com/en-us/linkedin/marketing/integrations/ads/account-structure/create-and-manage-account-users
+ * More Docs: https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/account-structure/create-and-manage-account-users
  */
 
 @RestController
